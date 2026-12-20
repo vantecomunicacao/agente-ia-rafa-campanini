@@ -6,7 +6,7 @@ Ele conversa de forma natural, descobre quem é a pessoa e encaminha:
 
 | Quem escreve | O que o agente faz |
 |---|---|
-| Fornecedor | Passa o WhatsApp do Compras: (43) 99149-0905 |
+| Fornecedor | Passa o WhatsApp do Compras: (43) 99149-0905, e manda o cartão de contato "Compras Engedomus" (só na primeira vez) |
 | Currículo | Orienta enviar para contato@engedomus.com |
 | Reclamação | Acolhe e orienta enviar para contato@engedomus.com (com endereço da obra e fotos) |
 | Dúvida | Responde o que está no prompt; o resto vai para o e-mail |
@@ -35,7 +35,7 @@ Hoje tudo roda só no número do Vante, pela instância Evolution `aviso-vante-n
 
 1. Conectar o 43 3037-9430 (YCloud ou outra) e trocar o envio/recebimento.
 2. Tirar a trava de teste (`PERMITIDOS` no nó "Normaliza mensagem" e a linha `whatsapp in (...)` nos SQL do follow-up).
-3. Trocar `DESTINO` no nó "Monta aviso" para o WhatsApp do Rafa.
+3. Trocar `DESTINO` no nó "Monta aviso" para o WhatsApp do Rafa, e trocar os envios (texto e cartão de contato) da Evolution para a YCloud.
 4. Colocar a base de conhecimento do Rafa no prompt (`prompts/`).
 5. Devolver o número do Vante à regra Dra Denise no roteador.
 
